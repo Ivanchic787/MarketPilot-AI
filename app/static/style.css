@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;background:#f3f5fa;color:#19243a;font:14px Arial,sans-serif;display:flex;min-height:100vh}
+aside{width:230px;background:#142039;color:#e8edff;padding:25px 17px;display:flex;flex-direction:column;flex-shrink:0}
+aside h2{font-size:19px;margin:0 0 42px}em{color:#8da5ff;font-style:normal}aside p{font-size:10px;letter-spacing:1.4px;color:#8592ae;margin:0 8px 12px}
+aside button{border:0;text-align:left;background:transparent;color:#c3cce0;padding:13px;border-radius:8px;margin:3px 0;cursor:pointer}
+aside button:hover,aside button.selected{background:#2a3b60;color:white}.sidefoot{margin-top:auto;color:#8290aa;font-size:11px}
+main{flex:1;padding:0 34px;min-width:0}header{height:105px;border-bottom:1px solid #e1e6f0;display:flex;align-items:center;justify-content:space-between}
+header small{color:#8993a7;font-size:10px;letter-spacing:1px}h1{font-size:25px;margin:7px 0}header span{color:#148b67;font-size:12px}
+.welcome{margin:25px 0 17px}.welcome p,.muted{color:#7b879b;font-size:12px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:18px 0}
+.card,.panel{background:white;border:1px solid #e6eaf2;border-radius:12px;padding:18px;box-shadow:0 5px 20px #1c2a4a08}
+.card small{color:#7c879b}.num{font-size:27px;font-weight:bold;margin:13px 0 3px}.panel{margin:15px 0;overflow:auto}
+h3{margin:0 0 14px;font-size:15px}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:left;padding:12px 9px;border-bottom:1px solid #edf0f5;font-size:12px}th{color:#8993a5;font-size:10px}
+button.action{background:#4969e8;color:white;border:0;border-radius:7px;padding:10px 13px;cursor:pointer}
+input{padding:10px;border:1px solid #dfe4ed;border-radius:7px;margin:5px}footer{padding:18px 0;color:#8a94a6;font-size:10px}
+@media(max-width:750px){body{display:block}aside{width:100%;padding:13px;display:block}aside h2{margin:0 0 10px}aside p,.sidefoot{display:none}aside button{padding:9px}main{padding:0 13px}.stats{grid-template-columns:repeat(2,1fr)}header{height:85px}}
